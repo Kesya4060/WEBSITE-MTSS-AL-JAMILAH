@@ -1,0 +1,246 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    min-height: 100vh;
+    padding: 45px 18px;
+    background:
+        radial-gradient(circle at 10% 15%, rgba(35, 145, 95, .65), transparent 35%),
+        radial-gradient(circle at 90% 85%, rgba(196, 157, 55, .45), transparent 30%),
+        linear-gradient(135deg, #075b43, #003e32, #063c2d);
+    color: #263b32;
+}
+
+/* KARTU FORMULIR */
+
+.container {
+    width: 100%;
+    max-width: 620px;
+    margin: auto;
+}
+
+.form-box {
+    background: #f9fbfa;
+    padding: 35px 55px 45px;
+    border-radius: 22px;
+    box-shadow: 0 20px 55px rgba(0, 0, 0, .22);
+    border: 1px solid rgba(255,255,255,.5);
+}
+
+/* LOGO HIJAU */
+
+.form-box h1 {
+    text-align: center;
+    color: #075b43;
+    font-size: 30px;
+    font-weight: 800;
+    padding-top: 5px;
+    margin-bottom: 8px;
+}
+
+.form-box h1::before {
+    content: "✦";
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100px;
+    height: 100px;
+    margin: 0 auto 28px;
+    border-radius: 30px;
+    background: linear-gradient(135deg, #075b43, #15965e);
+    color: #f5d879;
+    font-size: 43px;
+    box-shadow: 0 12px 25px rgba(0, 91, 67, .18);
+}
+
+.form-box h3 {
+    text-align: center;
+    color: #7b8981;
+    font-size: 16px;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.deskripsi {
+    text-align: center;
+    color: #87928c;
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+/* LABEL */
+
+label {
+    display: block;
+    color: #24523d;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 19px 0 9px;
+}
+
+/* INPUT */
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 15px 17px;
+    border: 1.5px solid #d9e3dc;
+    border-radius: 13px;
+    background: #f9fbfa;
+    color: #34483b;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+    transition: .25s ease;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    background: white;
+    border-color: #08764e;
+    box-shadow: 0 0 0 4px rgba(8, 118, 78, .09);
+}
+
+textarea {
+    min-height: 105px;
+    resize: vertical;
+}
+
+/* TOMBOL KIRIM */
+
+button {
+    width: 100%;
+    padding: 16px;
+    margin-top: 28px;
+    border: none;
+    border-radius: 13px;
+    background: linear-gradient(100deg, #075b43, #15965e);
+    color: white;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 9px 20px rgba(0, 91, 67, .17);
+    transition: .3s ease;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 25px rgba(0, 91, 67, .25);
+}
+
+/* KEMBALI */
+
+.btn-kembali {
+    display: block;
+    width: 100%;
+    text-align: center;
+    padding: 14px;
+    margin-top: 14px;
+    border: 1px solid #dce6df;
+    border-radius: 13px;
+    color: #245c43;
+    background: white;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    transition: .3s;
+}
+
+.btn-kembali:hover {
+    background: #edf6ef;
+    border-color: #198754;
+}
+
+/* PESAN ERROR */
+
+.pesan-error {
+    background: #fff0f0;
+    border: 1px solid #f0c6c6;
+    color: #b42318;
+    padding: 13px;
+    border-radius: 10px;
+    font-size: 13px;
+    margin-bottom: 18px;
+}
+
+/* KONFIRMASI BERHASIL */
+
+.kotak-sukses {
+    text-align: center;
+    background: white;
+    border: 1px solid #dcece0;
+    border-radius: 16px;
+    padding: 35px 25px;
+    margin-top: 25px;
+}
+
+.ikon {
+    width: 75px;
+    height: 75px;
+    line-height: 75px;
+    margin: 0 auto 20px;
+    border-radius: 25px;
+    background: linear-gradient(135deg, #075b43, #15965e);
+    color: white;
+    font-size: 38px;
+    box-shadow: 0 8px 20px rgba(0, 91, 67, .18);
+}
+
+.kotak-sukses h2 {
+    color: #075b43;
+    margin-bottom: 12px;
+}
+
+.kotak-sukses p {
+    color: #77867d;
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 22px;
+}
+
+.kotak-sukses a {
+    display: inline-block;
+    background: linear-gradient(100deg, #075b43, #15965e);
+    color: white;
+    text-decoration: none;
+    padding: 13px 25px;
+    border-radius: 10px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+    body {
+        padding: 20px 12px;
+    }
+
+    .form-box {
+        padding: 28px 22px 32px;
+        border-radius: 17px;
+    }
+
+    .form-box h1 {
+        font-size: 24px;
+    }
+
+    .form-box h1::before {
+        width: 78px;
+        height: 78px;
+        border-radius: 23px;
+        font-size: 35px;
+        margin-bottom: 22px;
+    }
+
+    .form-box h3 {
+        font-size: 14px;
+    }
+}

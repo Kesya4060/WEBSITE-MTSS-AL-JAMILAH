@@ -1,0 +1,646 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* =========================
+   PENGATURAN DASAR
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f3f6f3;
+    color: #26352c;
+}
+
+/* =========================
+   SIDEBAR
+========================= */
+
+.sidebar {
+    width: 250px;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding: 25px 18px;
+    background: linear-gradient(180deg, #07543e, #022c22);
+    border-right: 3px solid #d4af37;
+    overflow-y: auto;
+    z-index: 100;
+}
+
+.logo-sekolah {
+    text-align: center;
+    padding-bottom: 22px;
+    border-bottom: 2px solid #d4af37;
+}
+
+.logo-sekolah img {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.logo-sekolah h2 {
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.logo-sekolah p {
+    color: #d4dcd7;
+    font-size: 11px;
+    margin-top: 5px;
+}
+
+.sidebar nav {
+    margin-top: 30px;
+}
+
+.sidebar nav a {
+    display: block;
+    text-decoration: none;
+    color: #e5eee9;
+    padding: 13px 15px;
+    margin-bottom: 9px;
+    border-radius: 7px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.sidebar nav a:hover,
+.sidebar nav a.active {
+    background: rgba(255,255,255,0.13);
+    color: #f2d36b;
+    border-left: 4px solid #d4af37;
+}
+
+.sidebar nav a.logout {
+    margin-top: 35px;
+    background: rgba(255, 70, 70, 0.12);
+    color: #ffbaba;
+}
+
+.sidebar nav a.logout:hover {
+    background: #a83232;
+    color: white;
+}
+
+/* =========================
+   AREA UTAMA
+========================= */
+
+.main {
+    margin-left: 250px;
+    padding: 25px 35px;
+    min-height: 100vh;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 20px;
+    border-bottom: 3px solid #d4af37;
+    gap: 15px;
+}
+
+.header h2 {
+    color: #064e3b;
+    font-size: 21px;
+    font-weight: 600;
+}
+
+.header p {
+    color: #849087;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.admin-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #07543e;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.admin-icon {
+    width: 36px;
+    height: 36px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    background: #07543e;
+    color: #f2d36b;
+    border: 2px solid #d4af37;
+    font-weight: 600;
+}
+
+/* =========================
+   KONTEN
+========================= */
+
+.content {
+    padding-top: 25px;
+}
+
+/* =========================
+   WELCOME
+========================= */
+
+.welcome {
+    background: white;
+    padding: 23px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    border-left: 5px solid #d4af37;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+}
+
+.welcome h2 {
+    color: #07543e;
+    font-size: 18px;
+    margin-bottom: 6px;
+}
+
+.welcome p {
+    color: #849087;
+    font-size: 12px;
+}
+
+/* =========================
+   NOTIFIKASI
+========================= */
+
+.alert {
+    padding: 13px 16px;
+    background: #e3f5e9;
+    color: #176b3b;
+    border-left: 4px solid #239653;
+    border-radius: 7px;
+    margin-bottom: 20px;
+    font-size: 13px;
+}
+
+.alert.error {
+    background: #fde8e8;
+    color: #a83232;
+    border-left-color: #d64545;
+}
+
+/* =========================
+   TOTAL GURU
+========================= */
+
+.summary {
+    background: white;
+    padding: 22px 25px;
+    border-radius: 12px;
+    border-top: 3px solid #d4af37;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.summary span {
+    color: #849087;
+    font-size: 13px;
+}
+
+.summary h2 {
+    color: #07543e;
+    font-size: 27px;
+    margin-top: 5px;
+}
+
+.summary-icon {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 12px;
+    background: #e6f3ec;
+    font-size: 27px;
+}
+
+/* =========================
+   FORM TAMBAH GURU
+========================= */
+
+.form-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+    margin-bottom: 25px;
+}
+
+.form-card h3 {
+    color: #07543e;
+    font-size: 17px;
+    padding-bottom: 13px;
+    margin-bottom: 22px;
+    border-bottom: 2px solid #d4af37;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+}
+
+.field.full {
+    grid-column: 1 / -1;
+}
+
+.field label {
+    font-size: 12px;
+    color: #405348;
+    font-weight: 500;
+    margin-bottom: 7px;
+}
+
+.field input,
+.field select,
+.field textarea {
+    width: 100%;
+    padding: 11px 13px;
+    border: 1px solid #dce5de;
+    border-radius: 7px;
+    outline: none;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    color: #26352c;
+    background: white;
+    transition: 0.3s;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+    border-color: #07543e;
+    box-shadow: 0 0 0 3px rgba(7,84,62,0.08);
+}
+
+.field textarea {
+    resize: vertical;
+}
+
+/* =========================
+   TOMBOL FORM
+========================= */
+
+.form-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 22px;
+    flex-wrap: wrap;
+}
+
+.btn-add,
+.btn-cancel {
+    border: none;
+    padding: 11px 20px;
+    border-radius: 7px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-add {
+    background: #07543e;
+    color: white;
+}
+
+.btn-add:hover {
+    background: #043b2c;
+}
+
+.btn-cancel {
+    background: #edf1ed;
+    color: #46564c;
+}
+
+.btn-cancel:hover {
+    background: #dce5de;
+}
+
+/* =========================
+   TABEL DATA GURU
+========================= */
+
+.table-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+    margin-bottom: 25px;
+}
+
+.table-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+    gap: 10px;
+}
+
+.table-heading h3 {
+    color: #07543e;
+    font-size: 17px;
+}
+
+.table-heading span {
+    background: #e6f3ec;
+    color: #07543e;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+}
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    min-width: 750px;
+    border-collapse: collapse;
+}
+
+table thead {
+    background: #07543e;
+    color: white;
+}
+
+table th {
+    padding: 14px 12px;
+    font-size: 12px;
+    font-weight: 600;
+    text-align: left;
+    white-space: nowrap;
+}
+
+table td {
+    padding: 12px;
+    font-size: 11px;
+    color: #46564c;
+    border-bottom: 1px solid #edf1ed;
+    vertical-align: middle;
+}
+
+table tbody tr:hover {
+    background: #f5faf6;
+}
+
+/* =========================
+   FOTO GURU
+========================= */
+
+.foto-tabel,
+table td img {
+    width: 55px !important;
+    height: 55px !important;
+    max-width: 55px !important;
+    max-height: 55px !important;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 2px solid #d4af37;
+    display: block;
+}
+
+.tanpa-foto {
+    display: inline-block;
+    font-size: 11px;
+    color: #999;
+}
+
+/* =========================
+   TOMBOL AKSI
+========================= */
+
+.actions {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    flex-wrap: wrap;
+}
+
+.actions form {
+    margin: 0;
+}
+
+.btn-edit,
+.btn-delete {
+    display: inline-block;
+    border: none;
+    padding: 7px 12px;
+    border-radius: 5px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 11px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-edit {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.btn-edit:hover {
+    background: #f2d36b;
+}
+
+.btn-delete {
+    background: #fde8e8;
+    color: #b83232;
+}
+
+.btn-delete:hover {
+    background: #d64545;
+    color: white;
+}
+
+.empty {
+    text-align: center;
+    padding: 30px;
+    color: #999;
+}
+
+/* =========================
+   TOMBOL KEMBALI
+========================= */
+
+.back-button {
+    display: inline-block;
+    text-decoration: none;
+    background: #07543e;
+    color: white;
+    padding: 11px 18px;
+    border-radius: 7px;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.back-button:hover {
+    background: #043b2c;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 1000px) {
+    .main {
+        padding: 25px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .field.full {
+        grid-column: auto;
+    }
+}
+
+@media (max-width: 750px) {
+    .sidebar {
+        width: 200px;
+        padding: 20px 12px;
+    }
+
+    .main {
+        margin-left: 200px;
+        padding: 20px;
+    }
+
+    .header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .table-card,
+    .form-card {
+        padding: 18px;
+    }
+}
+
+@media (max-width: 600px) {
+    .sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+        border-right: none;
+        border-bottom: 3px solid #d4af37;
+    }
+
+    .sidebar nav {
+        margin-top: 15px;
+    }
+
+    .main {
+        margin-left: 0;
+        padding: 18px;
+    }
+
+    .summary {
+        padding: 18px;
+    }
+}
+
+/* =========================
+   KOLOM PENCARIAN DATA
+   Tambahkan di bagian paling bawah CSS masing-masing halaman
+========================= */
+.search-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 20px 0;
+    flex-wrap: wrap;
+}
+
+.search-box input {
+    flex: 1;
+    min-width: 220px;
+    padding: 12px 15px;
+    border: 1px solid #d5ded9;
+    border-radius: 8px;
+    outline: none;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    background: #ffffff;
+}
+
+.search-box input:focus {
+    border-color: #07543e;
+    box-shadow: 0 0 0 3px rgba(7, 84, 62, 0.10);
+}
+
+.search-box button {
+    padding: 12px 22px;
+    border: none;
+    border-radius: 8px;
+    background: #07543e;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.search-box button:hover {
+    background: #022c22;
+}
+
+.search-box a {
+    padding: 12px 18px;
+    border-radius: 8px;
+    background: #e8eee9;
+    color: #07543e;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.search-box a:hover {
+    background: #d5e3d9;
+}
+
+@media (max-width: 600px) {
+    .search-box {
+        align-items: stretch;
+    }
+
+    .search-box input {
+        flex-basis: 100%;
+    }
+}

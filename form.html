@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Website sekolah</title>
+        <link rel="stylesheet" href="login.css">
+    </head>
+    <body>
+        <div class="login-container">
+            <div class="login-card">
+                <div class="login-header">
+                    <i class="fas fa-user-shield"></i>
+                    <h1>LOGIN ADMIN</h1>
+                    <p>MTs Swasta Al-Jamilah</p>
+                </div>
+                <form action="login.php" method="POST">
+                    <div class="input-group">
+                        <label>Username</label>
+                        <input type="text" name="username" placeholder="Masukkan username" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Password</label>
+                        <div class="password-box">
+                        <input type="password" id="password" name="password" placeholder="Masukkan password" required>
+                        <button type="button" onclick="document.getElementById('password').type=(document.getElementById('password').type === 'password')? 'text' : 'password';">
+                            👁</button>
+                    </div>
+                    <button type="submit" class="btn-login">Login</a>
+                    </button>
+                    <button type="submit">
+                        <a href="index.html" class="btn-back">Kembali</a>
+                    </button>
+                </form>
+            </div>
+        </div>
+        <script>
+    
+        </script>
+        </body>
+        </html>

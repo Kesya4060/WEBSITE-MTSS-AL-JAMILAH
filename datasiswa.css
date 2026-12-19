@@ -1,0 +1,599 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f3f6f3;
+    color: #26352c;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 250px;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding: 25px 18px;
+    background: linear-gradient(180deg, #07543e, #022c22);
+    border-right: 3px solid #d4af37;
+    color: white;
+    overflow-y: auto;
+}
+
+.logo-sekolah {
+    text-align: center;
+    padding-bottom: 25px;
+    border-bottom: 1px solid rgba(255,255,255,.15);
+}
+
+.logo-sekolah img {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.logo-sekolah h2 {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.logo-sekolah p {
+    font-size: 11px;
+    color: #d1e7dc;
+    margin-top: 4px;
+}
+
+.logo-sekolah::after {
+    content: "";
+    display: block;
+    width: 65px;
+    height: 3px;
+    margin: 16px auto 0;
+    border-radius: 10px;
+    background: linear-gradient(90deg, #c49a36, #f5d77a, #c49a36);
+}
+
+/* MENU */
+.sidebar nav {
+    margin-top: 30px;
+}
+
+.sidebar nav a {
+    display: block;
+    padding: 13px 15px;
+    margin-bottom: 9px;
+    color: #e5eee9;
+    text-decoration: none;
+    font-size: 13px;
+    border-radius: 8px;
+    transition: .3s;
+}
+
+.sidebar nav a:hover,
+.sidebar nav a.active {
+    background: rgba(255,255,255,.15);
+    color: #f5d77a;
+    border-left: 4px solid #d4af37;
+}
+
+.sidebar nav a.logout {
+    margin-top: 35px;
+    color: #ffd5d5;
+}
+
+.sidebar nav a.logout:hover {
+    background: rgba(255,80,80,.15);
+    border-left-color: #e57373;
+}
+
+/* MAIN */
+.main {
+    margin-left: 250px;
+    padding: 25px 35px;
+    min-height: 100vh;
+}
+
+/* HEADER */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 20px;
+    border-bottom: 3px solid #d4af37;
+}
+
+.header h2 {
+    font-size: 21px;
+    color: #064e3b;
+}
+
+.header p {
+    font-size: 12px;
+    color: #777;
+    margin-top: 5px;
+}
+
+.admin-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #064e3b;
+}
+
+.admin-icon {
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #07543e;
+    color: #f5d77a;
+    border-radius: 50%;
+    border: 2px solid #d4af37;
+}
+
+/* CONTENT */
+.content {
+    padding-top: 25px;
+}
+
+/* WELCOME */
+.welcome {
+    background: white;
+    padding: 23px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    border-left: 5px solid #d4af37;
+    box-shadow: 0 4px 15px rgba(0,0,0,.05);
+}
+
+.welcome h2 {
+    color: #064e3b;
+    font-size: 18px;
+    margin-bottom: 7px;
+}
+
+.welcome p {
+    font-size: 12px;
+    color: #777;
+}
+
+.welcome::after {
+    content: "";
+    display: block;
+    width: 90px;
+    height: 3px;
+    margin-top: 15px;
+    border-radius: 10px;
+    background: linear-gradient(90deg, #c49a36, #f5d77a);
+}
+
+/* ALERT */
+.alert {
+    padding: 13px 17px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    font-size: 12px;
+    background: #e4f5e9;
+    color: #176b3a;
+    border-left: 4px solid #249653;
+}
+
+.alert.error {
+    background: #ffe9e9;
+    color: #b42323;
+    border-left-color: #d93030;
+}
+
+/* SUMMARY */
+.summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    padding: 22px 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    border-top: 3px solid #d4af37;
+    box-shadow: 0 4px 15px rgba(0,0,0,.05);
+}
+
+.summary span {
+    color: #777;
+    font-size: 12px;
+}
+
+.summary h2 {
+    color: #064e3b;
+    font-size: 28px;
+    margin-top: 5px;
+}
+
+.summary-icon {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e6f3eb;
+    border-radius: 12px;
+    font-size: 27px;
+}
+
+/* FORM CARD */
+.form-card {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,.05);
+}
+
+.form-card h3 {
+    color: #064e3b;
+    font-size: 17px;
+    padding-bottom: 12px;
+    margin-bottom: 22px;
+    border-bottom: 2px solid #d4af37;
+}
+
+/* FORM GRID */
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+}
+
+.field label {
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 7px;
+    color: #405448;
+}
+
+.field input,
+.field select,
+.field textarea {
+    width: 100%;
+    padding: 11px 13px;
+    border: 1px solid #dce5de;
+    border-radius: 7px;
+    outline: none;
+    font-family: inherit;
+    font-size: 12px;
+    color: #34483c;
+    background: #fbfdfb;
+    transition: .3s;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+    border-color: #08734f;
+    box-shadow: 0 0 0 3px rgba(8,115,79,.10);
+}
+
+.field textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+/* ALAMAT FULL WIDTH */
+.field.full {
+    grid-column: 1 / -1;
+}
+
+/* FORM BUTTON */
+.form-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 23px;
+}
+
+.btn-add,
+.btn-cancel {
+    display: inline-block;
+    padding: 11px 20px;
+    border: none;
+    border-radius: 7px;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.btn-add {
+    background: #08734f;
+    color: white;
+}
+
+.btn-add:hover {
+    background: #04583c;
+    transform: translateY(-2px);
+}
+
+.btn-cancel {
+    background: #e9eee9;
+    color: #405448;
+}
+
+.btn-cancel:hover {
+    background: #dce5de;
+}
+
+/* TABLE CARD */
+.table-card {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,.05);
+}
+
+.table-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.table-heading h3 {
+    color: #064e3b;
+    font-size: 17px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #d4af37;
+}
+
+.table-heading span {
+    font-size: 11px;
+    color: #777;
+    background: #edf5ef;
+    padding: 7px 12px;
+    border-radius: 20px;
+}
+
+/* TABLE */
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    border-radius: 8px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 850px;
+}
+
+table th {
+    background: #07523d;
+    color: white;
+    padding: 14px 12px;
+    font-size: 11px;
+    font-weight: 600;
+    text-align: left;
+    white-space: nowrap;
+}
+
+table td {
+    padding: 13px 12px;
+    font-size: 11px;
+    color: #46564c;
+    border-bottom: 1px solid #e8eee9;
+}
+
+table tbody tr:hover {
+    background: #f5faf6;
+}
+
+table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.empty {
+    text-align: center;
+    padding: 25px;
+    color: #999;
+}
+
+/* ACTION BUTTON */
+.actions {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.actions form {
+    margin: 0;
+}
+
+.btn-edit,
+.btn-delete {
+    display: inline-block;
+    padding: 7px 11px;
+    border: none;
+    border-radius: 5px;
+    font-size: 10px;
+    font-family: inherit;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.btn-edit {
+    background: #fff2cc;
+    color: #946b00;
+}
+
+.btn-edit:hover {
+    background: #f5dfa0;
+}
+
+.btn-delete {
+    background: #ffe2e2;
+    color: #c62828;
+}
+
+.btn-delete:hover {
+    background: #ffcaca;
+}
+
+/* BACK BUTTON */
+.back-button {
+    display: inline-block;
+    margin-top: 5px;
+    padding: 11px 18px;
+    background: #07523d;
+    color: white;
+    text-decoration: none;
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: 500;
+    transition: .3s;
+}
+
+.back-button:hover {
+    background: #033b2b;
+    transform: translateY(-2px);
+}
+
+/* RESPONSIVE */
+@media (max-width: 1000px) {
+    .main {
+        padding: 22px;
+    }
+}
+
+@media (max-width: 750px) {
+    .sidebar {
+        width: 210px;
+    }
+
+    .main {
+        margin-left: 210px;
+        padding: 18px;
+    }
+}
+
+@media (max-width: 600px) {
+    .sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+        border-right: none;
+        border-bottom: 3px solid #d4af37;
+    }
+
+    .main {
+        margin-left: 0;
+        padding: 15px;
+    }
+
+    .header {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .field.full {
+        grid-column: auto;
+    }
+
+    .form-card,
+    .table-card {
+        padding: 18px;
+    }
+}
+
+/* =========================
+   KOLOM PENCARIAN DATA
+========================= */
+
+.search-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 20px 0;
+    flex-wrap: wrap;
+}
+
+.search-box input {
+    flex: 1;
+    min-width: 220px;
+    padding: 12px 15px;
+    border: 1px solid #d5ded9;
+    border-radius: 8px;
+    outline: none;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    background: #ffffff;
+}
+
+.search-box input:focus {
+    border-color: #07543e;
+    box-shadow: 0 0 0 3px rgba(7, 84, 62, 0.10);
+}
+
+.search-box button {
+    padding: 12px 22px;
+    border: none;
+    border-radius: 8px;
+    background: #07543e;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.search-box button:hover {
+    background: #022c22;
+}
+
+.search-box a {
+    padding: 12px 18px;
+    border-radius: 8px;
+    background: #e8eee9;
+    color: #07543e;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.search-box a:hover {
+    background: #d5e3d9;
+}
+
+@media (max-width: 600px) {
+    .search-box {
+        align-items: stretch;
+    }
+
+    .search-box input {
+        flex-basis: 100%;
+    }
+}

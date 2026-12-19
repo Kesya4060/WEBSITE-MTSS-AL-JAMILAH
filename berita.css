@@ -1,0 +1,405 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f3f6f3;
+    color: #26352c;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 6%;
+    background: linear-gradient(135deg, #07543e, #022c22);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 3px solid #d4af37;
+}
+
+.logo-section {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-section img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+}
+
+.logo-section h2 {
+    color: white;
+    font-size: 17px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 13px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #e5c65b;
+}
+
+.dropdown {
+    position: relative;
+}
+
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: #064e3b;
+    min-width: 180px;
+    padding: 12px;
+    border-radius: 8px;
+    border-top: 3px solid #d4af37;
+}
+
+.dropdown-menu a {
+    display: block;
+    padding: 10px;
+}
+
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+.login-btn {
+    background: #d4af37;
+    color: #063d2e !important;
+    padding: 9px 18px;
+    border-radius: 20px;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 27px;
+    cursor: pointer;
+}
+
+/* HEADER */
+.berita-header {
+    text-align: center;
+    padding: 65px 20px;
+    background: linear-gradient(135deg, #07543e, #022c22);
+    color: white;
+    border-bottom: 5px solid #d4af37;
+}
+
+.berita-header span {
+    color: #e5c65b;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: 600;
+}
+
+.berita-header h1 {
+    font-size: 34px;
+    margin: 12px 0;
+}
+
+.berita-header p {
+    font-size: 14px;
+    color: #dce9df;
+}
+
+/* DETAIL BERITA */
+.berita-detail {
+    max-width: 950px;
+    margin: 50px auto;
+    padding: 40px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 8px 30px rgba(0,0,0,.07);
+}
+
+.berita-kategori {
+    display: inline-block;
+    background: #eaf4ed;
+    color: #07543e;
+    border-left: 4px solid #d4af37;
+    padding: 8px 15px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 18px;
+}
+
+.berita-detail h1 {
+    color: #07543e;
+    font-size: 27px;
+    line-height: 1.5;
+    margin-bottom: 18px;
+}
+
+.berita-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    color: #7b887f;
+    font-size: 12px;
+    margin-bottom: 25px;
+}
+
+.berita-foto {
+    width: 100%;
+    height: 430px;
+    overflow: hidden;
+    border-radius: 12px;
+    border: 3px solid #e2c65e;
+    margin-bottom: 30px;
+}
+
+.berita-foto img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .5s;
+}
+
+.berita-foto:hover img {
+    transform: scale(1.04);
+}
+
+/* ISI BERITA */
+.berita-isi {
+    font-size: 14px;
+    line-height: 2;
+    color: #526057;
+    text-align: justify;
+}
+
+.berita-isi p {
+    margin-bottom: 18px;
+}
+
+.berita-isi .pembuka {
+    color: #07543e;
+    font-weight: 500;
+    font-size: 15px;
+}
+
+/* TOMBOL KEMBALI */
+.berita-kembali {
+    margin-top: 35px;
+    padding-top: 25px;
+    border-top: 1px solid #e5e5e5;
+}
+
+.berita-kembali a {
+    display: inline-block;
+    background: #07543e;
+    color: white;
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 7px;
+    font-size: 13px;
+    transition: .3s;
+}
+
+.berita-kembali a:hover {
+    background: #d4af37;
+    color: #022c22;
+    transform: translateX(-4px);
+}
+
+/* FOOTER */
+.footer {
+    background: #022c22;
+    color: white;
+    padding: 40px 8% 20px;
+    border-top: 4px solid #d4af37;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    margin-bottom: 30px;
+}
+
+.footer h3 {
+    color: #e5c65b;
+    margin-bottom: 15px;
+    font-size: 17px;
+}
+
+.footer p {
+    color: #d0ddd4;
+    font-size: 12px;
+    line-height: 1.9;
+    margin-bottom: 8px;
+}
+
+.sosmed {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.sosmed a {
+    color: #e5c65b;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+.footer hr {
+    border: 0;
+    border-top: 1px solid rgba(255,255,255,.2);
+}
+
+.copyright {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 11px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: #064e3b;
+        flex-direction: column;
+        align-items: stretch;
+        padding: 20px 6%;
+        gap: 18px;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .dropdown-menu {
+        position: static;
+        margin-top: 10px;
+    }
+
+    .dropdown:hover .dropdown-menu {
+        display: block;
+    }
+}
+
+@media (max-width: 600px) {
+    .logo-section img {
+        width: 48px;
+        height: 48px;
+    }
+
+    .logo-section h2 {
+        font-size: 13px;
+    }
+
+    .berita-header h1 {
+        font-size: 25px;
+    }
+
+    .berita-detail {
+        margin: 25px 15px;
+        padding: 22px;
+    }
+
+    .berita-detail h1 {
+        font-size: 21px;
+    }
+
+    .berita-foto {
+        height: 250px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+}
+
+
+/* =========================
+   INFORMASI SPMB
+========================= */
+
+.spmb-info {
+    margin-top: 35px;
+    padding: 28px;
+    background: linear-gradient(135deg, #07543e, #022c22);
+    border-radius: 12px;
+    border-left: 5px solid #d4af37;
+    color: white;
+    text-align: center;
+}
+
+.spmb-info h3 {
+    color: #e5c65b;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.spmb-info p {
+    color: #e0eae3;
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.btn-daftar {
+    display: inline-block;
+    background: #d4af37;
+    color: #022c22;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.btn-daftar:hover {
+    background: white;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(212,175,55,.3);
+}
+
+@media (max-width: 600px) {
+    .spmb-info {
+        padding: 22px 15px;
+    }
+
+    .spmb-info h3 {
+        font-size: 17px;
+    }
+}

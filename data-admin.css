@@ -1,0 +1,514 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+    --hijau: #07543e;
+    --hijau-tua: #022c22;
+    --hijau-muda: #eaf4ee;
+    --emas: #d4af37;
+    --teks: #26352c;
+    --abu: #647067;
+    --putih: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f3f6f3;
+    color: var(--teks);
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 250px;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding: 25px 18px;
+    background: linear-gradient(180deg, #07543e, #022c22);
+    border-right: 3px solid var(--emas);
+    overflow-y: auto;
+}
+
+.logo-sekolah {
+    text-align: center;
+    padding-bottom: 22px;
+    border-bottom: 1px solid #ffffff35;
+    position: relative;
+}
+
+.logo-sekolah img {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.logo-sekolah h2 {
+    color: white;
+    font-size: 16px;
+    letter-spacing: 1px;
+}
+
+.logo-sekolah p {
+    color: #dce9df;
+    font-size: 11px;
+    margin-top: 5px;
+}
+
+.menu {
+    margin-top: 30px;
+}
+
+.menu a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #e9f2ec;
+    text-decoration: none;
+    padding: 13px 15px;
+    margin-bottom: 9px;
+    border-radius: 7px;
+    font-size: 13px;
+    transition: .3s;
+}
+
+.menu a:hover,
+.menu a.active {
+    color: #f1d778;
+    background: #ffffff17;
+    border-left: 4px solid var(--emas);
+}
+
+.menu-icon {
+    width: 22px;
+    font-size: 18px;
+    text-align: center;
+}
+
+.menu a.logout {
+    color: #ffd5d5;
+    margin-top: 35px;
+}
+
+.menu a.logout:hover {
+    background: #ff000022;
+    border-left-color: #ff7777;
+}
+
+/* MAIN */
+.main {
+    margin-left: 250px;
+    padding: 25px 35px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding-bottom: 20px;
+    border-bottom: 3px solid var(--emas);
+}
+
+.header h2 {
+    color: var(--hijau);
+    font-size: 21px;
+}
+
+.header p {
+    color: var(--abu);
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.admin-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--hijau);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.admin-icon {
+    width: 36px;
+    height: 36px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    color: var(--emas);
+    background: var(--hijau);
+    border: 2px solid var(--emas);
+}
+
+.content {
+    padding-top: 25px;
+}
+
+/* WELCOME */
+.welcome {
+    background: white;
+    padding: 23px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    border-left: 5px solid var(--emas);
+    box-shadow: 0 5px 18px #00000008;
+}
+
+.welcome h2 {
+    color: var(--hijau);
+    font-size: 18px;
+    margin-bottom: 7px;
+}
+
+.welcome p {
+    color: var(--abu);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* ALERT */
+.alert {
+    padding: 13px 17px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    font-size: 12px;
+}
+
+.alert.success {
+    color: #17633d;
+    background: #e5f6eb;
+    border-left: 4px solid #27985a;
+}
+
+.alert.error {
+    color: #a52c2c;
+    background: #fff0f0;
+    border-left: 4px solid #d9534f;
+}
+
+/* FORM */
+.form-card,
+.table-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 18px #00000008;
+    margin-bottom: 25px;
+}
+
+.form-card h3,
+.table-heading h3 {
+    color: var(--hijau);
+    font-size: 17px;
+    padding-bottom: 13px;
+    border-bottom: 2px solid var(--emas);
+    margin-bottom: 22px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group.full {
+    grid-column: 1 / -1;
+}
+
+.form-group label {
+    color: #39483e;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.form-group label small {
+    color: var(--abu);
+    font-weight: 400;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 11px 13px;
+    border: 1px solid #dce5de;
+    border-radius: 7px;
+    outline: none;
+    font-family: inherit;
+    font-size: 12px;
+    transition: .3s;
+}
+
+.form-group input:focus {
+    border-color: var(--hijau);
+    box-shadow: 0 0 0 3px #07543e15;
+}
+
+.form-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 22px;
+}
+
+.btn-simpan,
+.btn-batal {
+    padding: 11px 20px;
+    border: none;
+    border-radius: 7px;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.btn-simpan {
+    color: white;
+    background: linear-gradient(100deg, var(--hijau-tua), var(--hijau));
+}
+
+.btn-simpan:hover {
+    background: var(--emas);
+    color: var(--hijau-tua);
+}
+
+.btn-batal {
+    color: #526057;
+    background: #edf1ed;
+}
+
+.btn-batal:hover {
+    background: #dce5de;
+}
+
+/* TABEL */
+.table-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.table-heading h3 {
+    margin-bottom: 7px;
+}
+
+.table-heading p {
+    color: var(--abu);
+    font-size: 11px;
+    margin-bottom: 20px;
+}
+
+.total-admin {
+    padding: 8px 13px;
+    color: var(--hijau);
+    background: var(--hijau-muda);
+    border-left: 3px solid var(--emas);
+    border-radius: 5px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 650px;
+}
+
+thead {
+    color: white;
+    background: var(--hijau);
+}
+
+th {
+    padding: 14px 12px;
+    font-size: 11px;
+    font-weight: 600;
+    text-align: left;
+}
+
+td {
+    padding: 13px 12px;
+    border-bottom: 1px solid #edf0ed;
+    color: #46564c;
+    font-size: 11px;
+}
+
+tbody tr:hover {
+    background: #f5faf6;
+}
+
+.status {
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 5px;
+    font-size: 10px;
+    font-weight: 600;
+}
+
+.status.aktif {
+    color: #17633d;
+    background: #e5f6eb;
+}
+
+.status.biasa {
+    color: #82651a;
+    background: #fff5d9;
+}
+
+/* TOMBOL AKSI */
+.aksi {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    flex-wrap: wrap;
+}
+
+.aksi form {
+    margin: 0;
+}
+
+.btn-edit,
+.btn-hapus {
+    display: inline-block;
+    padding: 7px 11px;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    font-family: inherit;
+    font-size: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .25s;
+}
+
+.btn-edit {
+    color: #80631c;
+    background: #fff3ce;
+}
+
+.btn-edit:hover {
+    color: white;
+    background: #b38a20;
+}
+
+.btn-hapus {
+    color: #b33a3a;
+    background: #ffe5e5;
+}
+
+.btn-hapus:hover {
+    color: white;
+    background: #c94444;
+}
+
+.tidak-bisa {
+    color: #89928c;
+    font-size: 10px;
+    font-style: italic;
+}
+
+.empty-data {
+    padding: 30px;
+    text-align: center;
+    color: #89928c;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1000px) {
+    .main {
+        padding: 22px;
+    }
+}
+
+@media (max-width: 750px) {
+    .sidebar {
+        width: 200px;
+    }
+
+    .main {
+        margin-left: 200px;
+        padding: 20px 15px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-group.full {
+        grid-column: auto;
+    }
+}
+
+@media (max-width: 600px) {
+    .sidebar {
+        width: 65px;
+        padding: 20px 8px;
+    }
+
+    .logo-sekolah img {
+        width: 43px;
+        height: 43px;
+    }
+
+    .logo-sekolah h2,
+    .logo-sekolah p,
+    .menu a:not(.logout) {
+        font-size: 0;
+    }
+
+    .menu a {
+        justify-content: center;
+        padding: 13px 5px;
+    }
+
+    .menu-icon {
+        font-size: 19px;
+    }
+
+    .main {
+        margin-left: 65px;
+        padding: 15px 10px;
+    }
+
+    .header h2 {
+        font-size: 16px;
+    }
+
+    .header p {
+        font-size: 10px;
+    }
+
+    .admin-info span {
+        display: none;
+    }
+
+    .form-card,
+    .table-card {
+        padding: 17px;
+    }
+
+    .welcome {
+        padding: 18px;
+    }
+}

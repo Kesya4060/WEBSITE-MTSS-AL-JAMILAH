@@ -1,0 +1,658 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+    --hijau: #07543e;
+    --hijau-tua: #022c22;
+    --hijau-muda: #eaf4ee;
+    --emas: #d4af37;
+    --emas-muda: #f5dc8b;
+    --putih: #ffffff;
+    --teks: #26352c;
+    --abu: #647067;
+    --background: #f5f8f5;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--background);
+    color: var(--teks);
+    overflow-x: hidden;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+    width: 100%;
+    min-height: 85px;
+    padding: 12px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: linear-gradient(120deg, var(--hijau), var(--hijau-tua));
+    border-bottom: 3px solid var(--emas);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+}
+
+.logo-section {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-section img {
+    width: 58px;
+    height: 58px;
+    object-fit: contain;
+}
+
+.logo-section h2,
+.logo-section .logo-text {
+    color: var(--putih);
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: var(--putih);
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--emas-muda);
+}
+
+.nav-links li {
+    position: relative;
+}
+
+/* Dropdown Navbar */
+
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 180px;
+    padding: 10px 0;
+    margin-top: 15px;
+    list-style: none;
+    background: var(--putih);
+    border-top: 3px solid var(--emas);
+    border-radius: 0 0 8px 8px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.dropdown-menu li {
+    width: 100%;
+}
+
+.dropdown-menu a {
+    display: block;
+    padding: 11px 16px;
+    color: var(--hijau-tua);
+    font-size: 12px;
+}
+
+.dropdown-menu a:hover {
+    color: var(--hijau);
+    background: var(--hijau-muda);
+    padding-left: 21px;
+}
+
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+.menu-toggle {
+    display: none;
+    color: var(--putih);
+    font-size: 27px;
+    cursor: pointer;
+}
+
+/* =========================
+   HALAMAN BERITA UTAMA
+========================= */
+
+.berita {
+    width: 100%;
+    min-height: 100vh;
+    padding: 75px 7% 90px;
+    position: relative;
+    background:
+        radial-gradient(circle at top right, rgba(212, 175, 55, 0.10), transparent 28%),
+        var(--background);
+}
+
+.container-berita {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.judul {
+    text-align: center;
+    color: var(--hijau-tua);
+    font-size: 32px;
+    font-weight: 800;
+    margin-bottom: 12px;
+    animation: munculAtas 0.8s ease;
+}
+
+.judul::after {
+    content: "";
+    display: block;
+    width: 75px;
+    height: 4px;
+    margin: 15px auto 0;
+    border-radius: 10px;
+    background: linear-gradient(90deg, var(--emas), var(--emas-muda));
+}
+
+.subjudul {
+    max-width: 650px;
+    margin: 0 auto 45px;
+    text-align: center;
+    color: var(--abu);
+    font-size: 13px;
+    line-height: 1.9;
+    animation: munculAtas 1s ease;
+}
+
+/* =========================
+   GRID KARTU BERITA
+========================= */
+
+.berita-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+}
+
+/* Kartu berita */
+
+.berita-card {
+    background: var(--putih);
+    border-radius: 13px;
+    overflow: hidden;
+    box-shadow: 0 6px 22px rgba(0, 0, 0, 0.07);
+    border-bottom: 3px solid transparent;
+    transition: all 0.35s ease;
+    animation: munculBawah 0.8s ease both;
+}
+
+.berita-card:hover {
+    transform: translateY(-9px);
+    border-bottom-color: var(--emas);
+    box-shadow: 0 14px 30px rgba(2, 44, 34, 0.13);
+}
+
+/* Gambar berita */
+
+.gambar-wrapper {
+    width: 100%;
+    height: 225px;
+    overflow: hidden;
+    position: relative;
+    background: var(--hijau-muda);
+}
+
+.gambar-berita {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.berita-card:hover .gambar-berita {
+    transform: scale(1.07);
+}
+
+/* Isi kartu */
+
+.berita-card .isi {
+    padding: 22px;
+}
+
+.tanggal-berita {
+    display: inline-block;
+    color: #a98217;
+    background: #fff8df;
+    padding: 6px 11px;
+    border-radius: 5px;
+    font-size: 10px;
+    font-weight: 600;
+    margin-bottom: 13px;
+}
+
+.berita-card h3 {
+    color: var(--hijau);
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.6;
+    margin-bottom: 12px;
+    transition: 0.3s;
+}
+
+.berita-card:hover h3 {
+    color: #a98217;
+}
+
+.berita-card p {
+    color: var(--abu);
+    font-size: 12px;
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+
+/* Tombol baca berita */
+
+.btn-baca {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 11px 18px;
+    color: var(--putih);
+    background: linear-gradient(135deg, var(--hijau), var(--hijau-tua));
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-baca:hover {
+    color: var(--hijau-tua);
+    background: linear-gradient(135deg, var(--emas), var(--emas-muda));
+    transform: translateX(4px);
+}
+
+.berita-kosong {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 55px 20px;
+    color: var(--abu);
+    background: var(--putih);
+    border-radius: 12px;
+}
+
+/* =========================
+   HALAMAN DETAIL BERITA
+========================= */
+
+.detail-berita {
+    max-width: 950px;
+    margin: 65px auto 90px;
+    padding: 35px;
+    background: var(--putih);
+    border-radius: 13px;
+    box-shadow: 0 7px 25px rgba(0, 0, 0, 0.07);
+    border-top: 4px solid var(--emas);
+    animation: munculBawah 0.8s ease;
+}
+
+.detail-berita h1 {
+    color: var(--hijau-tua);
+    font-size: 27px;
+    font-weight: 800;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.detail-berita .tanggal-berita {
+    margin-bottom: 22px;
+}
+
+.detail-gambar {
+    width: 100%;
+    max-height: 480px;
+    display: block;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+.isi-detail {
+    color: #4c5b50;
+    font-size: 14px;
+    line-height: 2;
+    text-align: justify;
+    overflow-wrap: anywhere;
+}
+
+.isi-detail p {
+    margin-bottom: 15px;
+}
+
+/* =========================
+   INFORMASI PENDAFTARAN SPMB
+========================= */
+
+.detail-berita .spmb-info {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 35px;
+    padding: 25px 28px;
+    background: linear-gradient(135deg, var(--hijau), var(--hijau-tua));
+    border-left: 5px solid var(--emas);
+    border-radius: 10px;
+    box-shadow: 0 7px 20px rgba(0, 0, 0, 0.10);
+}
+
+.detail-berita .spmb-teks {
+    flex: 1;
+    min-width: 200px;
+}
+
+.detail-berita .spmb-teks h3 {
+    color: var(--emas-muda);
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.detail-berita .spmb-teks p {
+    color: var(--putih);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* Tombol daftar sekarang */
+
+.detail-berita .btn-daftar {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    padding: 14px 22px;
+    background: linear-gradient(135deg, var(--emas), var(--emas-muda));
+    color: var(--hijau-tua) !important;
+    text-decoration: none !important;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    border-radius: 6px;
+    border-bottom: 4px solid #a98217;
+    transition: all 0.3s ease;
+}
+
+.detail-berita .btn-daftar span {
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+.detail-berita .btn-daftar:hover {
+    background: var(--putih);
+    color: var(--hijau) !important;
+    transform: translateY(-4px);
+}
+
+.detail-berita .btn-daftar:hover span {
+    transform: translateX(5px);
+}
+
+/* Tombol kembali */
+
+.detail-berita .area-kembali {
+    margin-top: 30px;
+}
+
+.detail-berita .btn-kembali {
+    display: inline-block;
+    padding: 12px 20px;
+    background: var(--hijau);
+    color: var(--putih) !important;
+    text-decoration: none !important;
+    font-size: 12px;
+    font-weight: 600;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.detail-berita .btn-kembali:hover {
+    background: var(--hijau-tua);
+    transform: translateY(-3px);
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    width: 100%;
+    padding: 30px 7%;
+    text-align: center;
+    color: var(--putih);
+    background: linear-gradient(120deg, var(--hijau), var(--hijau-tua));
+    border-top: 3px solid var(--emas);
+}
+
+footer p {
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* =========================
+   ANIMASI
+========================= */
+
+@keyframes munculAtas {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes munculBawah {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =========================
+   RESPONSIVE TABLET
+========================= */
+
+@media (max-width: 1000px) {
+    .navbar {
+        padding-left: 4%;
+        padding-right: 4%;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .berita {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    .berita-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .detail-berita {
+        margin-left: 5%;
+        margin-right: 5%;
+    }
+}
+
+/* =========================
+   RESPONSIVE HP
+========================= */
+
+@media (max-width: 750px) {
+    .navbar {
+        min-height: 75px;
+    }
+
+    .logo-section img {
+        width: 48px;
+        height: 48px;
+    }
+
+    .logo-section h2,
+    .logo-section .logo-text {
+        font-size: 12px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        padding: 15px 7%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0;
+        background: var(--hijau-tua);
+        border-bottom: 3px solid var(--emas);
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links li {
+        width: 100%;
+        padding: 12px 0;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+    }
+
+    .dropdown-menu {
+        position: static;
+        display: none;
+        margin-top: 10px;
+        background: rgba(255, 255, 255, 0.08);
+        box-shadow: none;
+        border-top: 1px solid var(--emas);
+    }
+
+    .dropdown:hover .dropdown-menu {
+        display: block;
+    }
+
+    .dropdown-menu a {
+        color: var(--putih);
+    }
+
+    .berita {
+        padding: 55px 6% 70px;
+    }
+
+    .judul {
+        font-size: 26px;
+    }
+
+    .subjudul {
+        font-size: 12px;
+        margin-bottom: 30px;
+    }
+
+    .berita-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .gambar-wrapper {
+        height: 230px;
+    }
+
+    .detail-berita {
+        margin: 35px 5% 60px;
+        padding: 23px;
+    }
+
+    .detail-berita h1 {
+        font-size: 21px;
+    }
+
+    .isi-detail {
+        font-size: 13px;
+    }
+
+    .detail-berita .spmb-info {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 20px;
+    }
+
+    .detail-berita .btn-daftar {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 400px) {
+    .logo-section h2,
+    .logo-section .logo-text {
+        font-size: 10px;
+    }
+
+    .judul {
+        font-size: 23px;
+    }
+
+    .berita-card .isi {
+        padding: 18px;
+    }
+
+    .detail-berita {
+        padding: 18px;
+    }
+}
+
+body {
+    background: red !important;
+}
